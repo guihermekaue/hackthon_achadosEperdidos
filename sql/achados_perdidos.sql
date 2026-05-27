@@ -72,3 +72,18 @@ INSERT INTO audit_log (item_id, acao, detalhes) VALUES
 (8, 'CADASTRO',  'Item cadastrado: Guarda-chuva preto'),
 (9, 'CADASTRO',  'Item cadastrado: CNH em nome de Joao Silva'),
 (10, 'CADASTRO', 'Item cadastrado: Fone de ouvido JBL Bluetooth');
+
+CREATE TABLE usuarios (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nome VARCHAR(100) NOT NULL,
+    email VARCHAR(100) NOT NULL UNIQUE,
+    senha VARCHAR(255) NOT NULL
+);
+
+
+TRUNCATE TABLE usuarios;
+
+INSERT INTO usuarios (nome, email, senha) 
+VALUES ('Ana', 'ana@email.com', '123');
+
+SELECT * FROM usuarios;
